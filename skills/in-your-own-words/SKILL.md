@@ -1,5 +1,5 @@
 ---
-description: Restate the user's last instructions in your own words and list the requirements, before starting work
+description: Restate the user's last instructions in your own words and list the requirements. Await their approval before starting work.
 allowed-tools: Read, Bash(find:*), Bash(grep:*)
 ---
 
