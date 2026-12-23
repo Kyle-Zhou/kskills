@@ -22,6 +22,16 @@
       "name": "e2e",
       "description": "End-to-end feature delivery — design doc, subagent review, finalized plan, implementation, tests, and final review",
       "path": "skills/e2e/SKILL.md"
+    },
+    {
+      "name": "in-your-own-words",
+      "description": "Restate the user's last instructions in your own words and list the requirements, before starting work",
+      "path": "skills/in-your-own-words/SKILL.md"
+    },
+    {
+      "name": "design-doc",
+      "description": "Write a design doc for a proposed change — problem, approach, architecture/data-flow diagrams, and key decisions — and save it to a file",
+      "path": "skills/design-doc/SKILL.md"
     }
   ]
 }
