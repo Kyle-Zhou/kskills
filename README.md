@@ -16,6 +16,8 @@ See the [full install docs below](#install).
 - [`/architect`](#architect) - Keep architecture and data-flow diagrams synced with the codebase.
 - [`/diff-viewer`](#diff-viewer) - Review uncommitted changes side-by-side in a local browser UI.
 - [`/e2e`](#e2e) - Deliver a feature end-to-end: design, review, plan, implement, test, review.
+- [`/in-your-own-words`](#in-your-own-words) - Repeat back what you think the user wants, before doing it.
+- [`/design-doc`](#design-doc) - Write a design doc for a proposed change, before any code gets written.
 
 ## Skill Details
 
@@ -48,6 +50,16 @@ Solves for reviewing your own diffs somewhere roomier than a terminal. Opens aut
 Takes requirements through the full delivery cycle: writes a design doc, sends it to parallel subagents for review, triages their feedback, writes a finalized plan (invoking `/diagram-plan` for diagrams), implements it, adds a conservative set of E2E/integration tests around the happy path and key failure points, then runs a final review (`/code-review` if available, otherwise a simple review subagent).
 
 Solves for non-trivial features that deserve real design review before code gets written — not a fit for quick fixes.
+
+### [`/in-your-own-words`](skills/in-your-own-words/README.md)
+
+Takes the user's most recent instructions (or inline text/a file path) and restates them in plain language, then lists the requirements split into what was actually said versus what's being assumed, plus any open questions. No implementation — it's a checkpoint before work starts, meant to catch misunderstandings while they're still cheap to fix.
+
+### [`/design-doc`](skills/design-doc/README.md)
+
+Takes a description of a change (inline, a file path, or the conversation so far) and produces a five-section doc — problem, approach, a system-architecture diagram, a data-flow diagram, and important design-decision callouts — then saves it to a file. Asks where the doc should live if the repo has no existing convention for it.
+
+Solves for designs that get implemented before anyone's agreed on the shape of the change — writing it down first makes the architecture, the data flow, and the expensive-to-reverse decisions explicit and reviewable.
 
 ---
 
@@ -101,9 +113,9 @@ Re-run the same install command. Files that haven't changed are skipped; changed
 
 | Agent | How to invoke |
 |---|---|
-| Claude Code | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e` |
-| Conductor | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e` |
-| Cursor | Type `@diagram-plan`, `@architect`, `@diff-viewer`, or `@e2e` in chat |
+| Claude Code | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc` |
+| Conductor | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc` |
+| Cursor | Type `@diagram-plan`, `@architect`, `@diff-viewer`, `@e2e`, `@in-your-own-words`, or `@design-doc` in chat |
 
 ---
 
