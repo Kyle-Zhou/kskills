@@ -32,6 +32,16 @@
       "name": "design-doc",
       "description": "Write a design doc for a proposed change — problem, approach, architecture/data-flow diagrams, and key decisions — and save it to a file",
       "path": "skills/design-doc/SKILL.md"
+    },
+    {
+      "name": "unslop",
+      "description": "Cut AI tells out of any piece of writing — AI vocabulary, filler, hedging, formatting tells",
+      "path": "skills/unslop/SKILL.md"
+    },
+    {
+      "name": "technical-writing",
+      "description": "Layered technical-writing standard — Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
+      "path": "skills/technical-writing/SKILL.md"
     }
   ]
 }
