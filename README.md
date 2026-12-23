@@ -18,6 +18,8 @@ See the [full install docs below](#install).
 - [`/e2e`](#e2e) - Deliver a feature end-to-end: design, review, plan, implement, test, review.
 - [`/in-your-own-words`](#in-your-own-words) - Repeat back what you think the user wants, before doing it.
 - [`/design-doc`](#design-doc) - Write a design doc for a proposed change, before any code gets written.
+- [`/unslop`](#unslop) - Cut AI tells out of any piece of writing.
+- [`/technical-writing`](#technical-writing) - Write and review docs, RFCs, PR descriptions, and commit messages to one layered standard.
 
 ## Skill Details
 
@@ -60,6 +62,16 @@ Takes the user's most recent instructions (or inline text/a file path) and resta
 Takes a description of a change (inline, a file path, or the conversation so far) and produces a five-section doc — problem, approach, a system-architecture diagram, a data-flow diagram, and important design-decision callouts — then saves it to a file. Asks where the doc should live if the repo has no existing convention for it.
 
 Solves for designs that get implemented before anyone's agreed on the shape of the change — writing it down first makes the architecture, the data flow, and the expensive-to-reverse decisions explicit and reviewable.
+
+### [`/unslop`](skills/unslop/README.md)
+
+Scans text against a numbered catalog of AI-writing patterns, then rewrites — AI vocabulary ("delve", "crucial"), em dashes used as punctuation, chatbot phrases, vague attributions, forced triads, abstract metaphor nouns, and more — while preserving meaning and the intended tone. Rule numbers are stable ids that other skills (like `/technical-writing`) cite directly, so a removed rule leaves a gap rather than renumbering the rest.
+
+### [`/technical-writing`](skills/technical-writing/README.md)
+
+Combines four layers: Diátaxis (pick one mode — tutorial, how-to, reference, or explanation — per document), Google developer style (sentence-level rules: talk to the reader as "you", active voice, sentence-case headings), the Simplified Technical English instruction rules (one instruction per sentence, length caps, direct commands), and Global English syntax (no ambiguous pronouns, no idioms, one name per thing). It also invokes the `unslop` skill on everything it touches, since that skill owns the AI-tell catalog.
+
+Solves for docs that read fine in isolation but drift in voice and structure across a repo — this gives every doc the same backbone instead of reinventing conventions each time.
 
 ---
 
@@ -113,9 +125,9 @@ Re-run the same install command. Files that haven't changed are skipped; changed
 
 | Agent | How to invoke |
 |---|---|
-| Claude Code | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc` |
-| Conductor | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc` |
-| Cursor | Type `@diagram-plan`, `@architect`, `@diff-viewer`, `@e2e`, `@in-your-own-words`, or `@design-doc` in chat |
+| Claude Code | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc`, `/unslop`, `/technical-writing` |
+| Conductor | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc`, `/unslop`, `/technical-writing` |
+| Cursor | Type `@diagram-plan`, `@architect`, `@diff-viewer`, `@e2e`, `@in-your-own-words`, `@design-doc`, `@unslop`, or `@technical-writing` in chat |
 
 ---
 
