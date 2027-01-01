@@ -42,6 +42,11 @@
       "name": "technical-writing",
       "description": "Layered technical-writing standard — Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
       "path": "skills/technical-writing/SKILL.md"
+    },
+    {
+      "name": "research-first",
+      "description": "Before implementing a task that hinges on a best-practice judgment call (UX, naming, architecture, security, performance), research reputable current sources instead of reciting memorized training data, then implement the chosen option with citations",
+      "path": "skills/research-first/SKILL.md"
     }
   ]
 }
