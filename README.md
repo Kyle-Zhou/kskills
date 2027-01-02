@@ -20,6 +20,7 @@ See the [full install docs below](#install).
 - [`/design-doc`](#design-doc) - Write a design doc for a proposed change, before any code gets written.
 - [`/unslop`](#unslop) - Cut AI tells out of any piece of writing.
 - [`/technical-writing`](#technical-writing) - Write and review docs, RFCs, PR descriptions, and commit messages to one layered standard.
+- [`/research-first`](#research-first) - Research best-practice judgment calls against real sources, then implement the chosen option.
 
 ## Skill Details
 
@@ -73,6 +74,12 @@ Combines four layers: Diátaxis (pick one mode — tutorial, how-to, reference, 
 
 Solves for docs that read fine in isolation but drift in voice and structure across a repo — this gives every doc the same backbone instead of reinventing conventions each time.
 
+### [`/research-first`](skills/research-first/README.md)
+
+Splits a task into mechanical instructions versus judgment calls — UX copy, naming, architecture patterns, security or performance practices — where the requester is trusting the agent to know the right answer. For each judgment call it's not already confident about, searches the web for reputable, current sources before deciding, then implements the chosen option and reports a short citation trail: the question, the decision, and the source.
+
+Solves for decisions that get made on vibes because asking "do research if you're not sure" is easy to forget to say and tedious to repeat every time. Skips research for anything genuinely settled.
+
 ---
 
 ## Install
@@ -125,9 +132,9 @@ Re-run the same install command. Files that haven't changed are skipped; changed
 
 | Agent | How to invoke |
 |---|---|
-| Claude Code | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc`, `/unslop`, `/technical-writing` |
-| Conductor | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc`, `/unslop`, `/technical-writing` |
-| Cursor | Type `@diagram-plan`, `@architect`, `@diff-viewer`, `@e2e`, `@in-your-own-words`, `@design-doc`, `@unslop`, or `@technical-writing` in chat |
+| Claude Code | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc`, `/unslop`, `/technical-writing`, `/research-first` |
+| Conductor | `/diagram-plan`, `/architect`, `/diff-viewer`, `/e2e`, `/in-your-own-words`, `/design-doc`, `/unslop`, `/technical-writing`, `/research-first` |
+| Cursor | Type `@diagram-plan`, `@architect`, `@diff-viewer`, `@e2e`, `@in-your-own-words`, `@design-doc`, `@unslop`, `@technical-writing`, or `@research-first` in chat |
 
 ---
 
